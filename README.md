@@ -26,14 +26,19 @@ Prerequisites:
 Then:
 
 1. Download the `.zip` file from the latest [release](https://github.com/hlaueriksson/Community.PowerToys.Run.Plugin.Install/releases/latest) and extract it to:
-   - `%LocalAppData%\Microsoft\PowerToys\PowerToys Run\Plugins`
+    - `%LocalAppData%\Microsoft\PowerToys\PowerToys Run\Plugins`
 2. Restart PowerToys
+
+<a href='https://downgit.github.io/#/home?url=https://github.com/sbrjt/Community.PowerToys.Run.Plugin.Install/blob/main/install.bat'>
+   <img src="https://img.shields.io/badge/Install-teal?&logo=gnubash&logoColor=white" width="200" alt="Installer">
+</a>
+<!-- Replace sbrjt -> hlaueriksson -->
 
 ## Usage
 
 1. Open PowerToys Run with `alt + space`
 2. Type `install`
-   - A list of plugins will be displayed
+    - A list of plugins will be displayed
 3. Continue to type to find plugins
 4. Use ⬆️ and ⬇️ keys to select a plugin
 5. Press `Enter` to open the plugin website in the default browser
@@ -114,7 +119,7 @@ Windows PowerShell transcript start
 Start time: 20241015075857
 Username: DESKTOP-SHOAM2C\Henrik
 RunAs User: DESKTOP-SHOAM2C\Henrik
-Configuration Name: 
+Configuration Name:
 Machine: DESKTOP-SHOAM2C (Microsoft Windows NT 10.0.19045.0)
 Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File C:\Users\Henrik\AppData\Local\Microsoft\PowerToys\PowerToys Run\Plugins\Install\install.ps1 -command Uninstall -pluginDirectory C:\Users\Henrik\AppData\Local\Microsoft\PowerToys\PowerToys Run\Plugins\Bang
 Process ID: 7456
